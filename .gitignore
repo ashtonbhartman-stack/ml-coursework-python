@@ -1,0 +1,14 @@
+﻿*.o
+*.exe
+*.out
+__pycache__/
+*.pyc
+*.zip
+AutoLab/
+student_submission.json
+confirmation.txt
+__MACOSX/
+.DS_Store
+Thumbs.db
+.vscode/
+build/
