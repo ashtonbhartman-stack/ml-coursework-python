@@ -1,4 +1,4 @@
-﻿# Machine Learning Coursework (Python)
+# Machine Learning Coursework (Python)
 
 Selected work from Purdue ECE 20875, Spring 2026. Emphasis on implementing methods from
 scratch before reaching for a library.
@@ -16,17 +16,17 @@ scratch before reaching for a library.
 
 ## Highlights
 
-**Regression** â€” normalization constants are fit on the training split only and then
+**Regression** -- normalization constants are fit on the training split only and then
 applied to test, which is the part most implementations get wrong. The same AAPL-fitted
 model and normalization are then applied to GOOG to see how far a model transfers across
 tickers.
 
-**Poisoning and denoising** â€” Gaussian noise at sigma = 10 is injected into the training
+**Poisoning and denoising** -- Gaussian noise at sigma = 10 is injected into the training
 images, accuracy loss is measured across all three classifiers, then KernelPCA with
 `fit_inverse_transform` reconstructs the training set and accuracy is re-measured.
 Attack, damage, defense, recovery.
 
-**Language ID** â€” builds top-N character n-gram profiles per language and matches an
+**Language ID** -- builds top-N character n-gram profiles per language and matches an
 unknown sample by set overlap, with underscore padding to capture word-boundary n-grams.
 
 ## Setup
